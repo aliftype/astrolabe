@@ -39,6 +39,32 @@ nodes = (
 }
 );
 width = 100;
+},
+{
+associatedMasterId = m01;
+layerId = "4691EE6C-386F-4A03-91A5-48878733BBCE";
+name = "Single Line";
+shapes = (
+{
+attr = {
+lineCapEnd = 0;
+lineCapStart = 0;
+lineJoin = 1;
+strokeWidth = 50;
+};
+closed = 0;
+nodes = (
+(25,400,l),
+(24,436,o),
+(13,466,o),
+(-4,488,c),
+(25,504,l),
+(25,25,l),
+(100,25,l)
+);
+}
+);
+width = 100;
 }
 );
 metricLeft = "=alef-ar.isol";

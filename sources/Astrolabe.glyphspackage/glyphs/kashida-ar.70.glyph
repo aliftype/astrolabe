@@ -15,6 +15,27 @@ nodes = (
 }
 );
 width = 70;
+},
+{
+associatedMasterId = m01;
+layerId = "0A5DF4FA-1ABF-4354-B5CB-955ABC6D06C3";
+name = "Single Line";
+shapes = (
+{
+attr = {
+lineCapEnd = 0;
+lineCapStart = 0;
+lineJoin = 1;
+strokeWidth = 50;
+};
+closed = 0;
+nodes = (
+(-25,25,l),
+(70,25,l)
+);
+}
+);
+width = 70;
 }
 );
 metricLeft = "=-10";

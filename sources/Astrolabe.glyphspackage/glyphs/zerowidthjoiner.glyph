@@ -32,6 +32,40 @@ nodes = (
 }
 );
 width = 0;
+},
+{
+associatedMasterId = m01;
+layerId = "468ACB1B-69A3-43EA-9FDB-ED1B8E272F65";
+name = "Single Line";
+shapes = (
+{
+attr = {
+lineCapEnd = 0;
+lineCapStart = 0;
+lineJoin = 1;
+strokeWidth = 50;
+};
+closed = 0;
+nodes = (
+(0,486,l),
+(0,2,l)
+);
+},
+{
+attr = {
+lineCapEnd = 0;
+lineCapStart = 0;
+lineJoin = 1;
+strokeWidth = 50;
+};
+closed = 0;
+nodes = (
+(0,542,l),
+(0,542,l)
+);
+}
+);
+width = 0;
 }
 );
 unicode = 8205;

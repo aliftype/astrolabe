@@ -28,6 +28,29 @@ nodes = (
 }
 );
 width = 175;
+},
+{
+associatedMasterId = m01;
+layerId = "67F320A9-4567-4BE5-9E53-5F8DFB466E5D";
+name = "Single Line";
+shapes = (
+{
+attr = {
+lineCapEnd = 0;
+lineCapStart = 0;
+lineJoin = 1;
+strokeWidth = 50;
+};
+closed = 0;
+nodes = (
+(102,125,l),
+(74,99,o),
+(65,58,o),
+(85,25,c)
+);
+}
+);
+width = 175;
 }
 );
 metricWidth = "=period";

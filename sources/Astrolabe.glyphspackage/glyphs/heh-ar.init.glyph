@@ -84,6 +84,55 @@ nodes = (
 }
 );
 width = 450;
+},
+{
+associatedMasterId = m01;
+layerId = "B7A6B445-854C-46A0-B7F5-13ADDC114548";
+name = "Single Line";
+shapes = (
+{
+attr = {
+lineCapEnd = 0;
+lineCapStart = 0;
+lineJoin = 1;
+strokeWidth = 50;
+};
+closed = 0;
+nodes = (
+(75,25,l),
+(75,114,o),
+(121,200,o),
+(227,200,cs),
+(331,200,o),
+(375,114,o),
+(375,25,c),
+(0,25,l)
+);
+},
+{
+attr = {
+lineCapEnd = 0;
+lineCapStart = 0;
+lineJoin = "1";
+strokeWidth = 50;
+};
+closed = 0;
+nodes = (
+(125,218,l),
+(105,237,o),
+(79,255,o),
+(54,267,c),
+(79,294,l),
+(87,268,o),
+(107,239,o),
+(125,219,cs),
+(180,157,o),
+(210,91,o),
+(226,25,c)
+);
+}
+);
+width = 450;
 }
 );
 metricLeft = "=-10";

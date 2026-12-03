@@ -39,6 +39,72 @@ ref = "damma-ar";
 }
 );
 width = 116;
+},
+{
+associatedMasterId = m01;
+layerId = "731EB17D-7B82-4FF6-A450-6663EB8F0418";
+name = "Single Line";
+shapes = (
+{
+pos = (16,0);
+ref = "damma-ar";
+},
+{
+attr = {
+lineCapEnd = 0;
+lineCapStart = 0;
+lineJoin = 1;
+strokeWidth = 17;
+};
+closed = 0;
+nodes = (
+(104,579,l),
+(20,602,o),
+(-24,497,o),
+(38,495,c)
+);
+},
+{
+attr = {
+lineCapEnd = 0;
+lineCapStart = 0;
+lineJoin = 1;
+strokeWidth = 17;
+};
+closed = 0;
+nodes = (
+(90,493,l),
+(85,504,o),
+(52,523,o),
+(59,540,cs),
+(66,557,o),
+(98,556,o),
+(105,535,cs),
+(111,517,o),
+(95,495,o),
+(80,484,cs),
+(65,473,o),
+(47,467,o),
+(26,459,c)
+);
+},
+{
+attr = {
+lineCapEnd = 0;
+lineCapStart = 0;
+lineJoin = 1;
+strokeWidth = 17;
+};
+closed = 0;
+nodes = (
+(65,548,l),
+(60,546,o),
+(56,543,o),
+(50,538,c)
+);
+}
+);
+width = 116;
 }
 );
 metricLeft = "=0";

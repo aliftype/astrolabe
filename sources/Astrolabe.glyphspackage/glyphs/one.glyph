@@ -87,6 +87,28 @@ nodes = (
 );
 visible = 1;
 width = 200;
+},
+{
+associatedMasterId = m01;
+layerId = "FE6BAFC5-44A3-447A-AE78-13A630136E91";
+name = "Single Line";
+shapes = (
+{
+attr = {
+lineCapEnd = 0;
+lineCapStart = 0;
+lineJoin = 1;
+strokeWidth = 50;
+};
+closed = 0;
+nodes = (
+(50,375,l),
+(100,379,l),
+(100,26,l)
+);
+}
+);
+width = 200;
 }
 );
 unicode = 49;

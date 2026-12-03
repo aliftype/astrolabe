@@ -40,6 +40,36 @@ ref = "meem-ar.init";
 }
 );
 width = 550;
+},
+{
+associatedMasterId = m01;
+layerId = "B19A2FC7-CFB4-4972-9709-8BA0513D00FE";
+name = "Single Line";
+shapes = (
+{
+alignment = -1;
+pos = (283,0);
+ref = "meem-ar.init";
+},
+{
+attr = {
+lineCapEnd = 0;
+lineCapStart = 0;
+lineJoin = "1";
+strokeWidth = 50;
+};
+closed = 0;
+nodes = (
+(225,25,ls),
+(133,26,o),
+(86,35,o),
+(61,55,c),
+(45,25,l),
+(298,25,l)
+);
+}
+);
+width = 550;
 }
 );
 metricLeft = "=0";

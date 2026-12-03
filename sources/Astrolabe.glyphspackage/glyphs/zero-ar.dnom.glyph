@@ -27,6 +27,27 @@ scale = (0.8,0.7);
 }
 );
 width = 312;
+},
+{
+associatedMasterId = m01;
+layerId = "A802116A-6CC5-4377-B5A3-A1BFFDC25407";
+name = "Single Line";
+shapes = (
+{
+attr = {
+lineCapEnd = 0;
+lineCapStart = 0;
+lineJoin = 1;
+strokeWidth = 50;
+};
+closed = 0;
+nodes = (
+(156,64,l),
+(157,64,l)
+);
+}
+);
+width = 312;
 }
 );
 metricWidth = "=zero-ar.tf*.8";

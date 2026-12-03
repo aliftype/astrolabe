@@ -28,6 +28,43 @@ ref = "fatha-ar";
 }
 );
 width = 150;
+},
+{
+associatedMasterId = m01;
+layerId = "BD9709F1-ABBC-4DBA-8A14-70BC076B8396";
+name = "Single Line";
+shapes = (
+{
+ref = "fatha-ar";
+},
+{
+attr = {
+lineCapEnd = 0;
+lineCapStart = 0;
+lineJoin = 1;
+strokeWidth = 17;
+};
+closed = 0;
+nodes = (
+(128,545,l),
+(21,507,l)
+);
+},
+{
+attr = {
+lineCapEnd = 0;
+lineCapStart = 0;
+lineJoin = 1;
+strokeWidth = 17;
+};
+closed = 0;
+nodes = (
+(128,498,l),
+(21,463,l)
+);
+}
+);
+width = 150;
 }
 );
 metricWidth = "=fatha-ar";

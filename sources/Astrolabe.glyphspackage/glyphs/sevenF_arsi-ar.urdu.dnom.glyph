@@ -41,6 +41,20 @@ scale = (0.8,0.7);
 }
 );
 width = 312;
+},
+{
+associatedMasterId = m01;
+layerId = "3E5DCE3E-6B37-4332-8F0A-463A53F6EB15";
+name = "Single Line";
+shapes = (
+{
+alignment = -1;
+pos = (0,-100);
+ref = "sevenFarsi-ar.urdu";
+scale = (0.7,0.7);
+}
+);
+width = 312;
 }
 );
 metricWidth = "=zero-ar.dnom";

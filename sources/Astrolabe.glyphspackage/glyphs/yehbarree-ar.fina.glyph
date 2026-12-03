@@ -353,6 +353,154 @@ nodes = (
 }
 );
 width = 300;
+},
+{
+associatedMasterId = m01;
+layerId = "D1232BE2-4542-4146-8F18-7054BF8C66E4";
+name = "Single Line";
+shapes = (
+{
+alignment = -1;
+pos = (250,0);
+ref = "kashida-ar.50";
+},
+{
+attr = {
+lineCapEnd = 0;
+lineCapStart = 0;
+lineJoin = 1;
+strokeWidth = 50;
+};
+closed = 0;
+nodes = (
+(450,-100,l),
+(481,-99,o),
+(513,-91,o),
+(538,-71,c),
+(554,-100,l),
+(30,-100,l),
+(48,-54,o),
+(81,-14,o),
+(123,12,c),
+(70,143,l),
+(151,212,l),
+(226,25,l),
+(300,25,l)
+);
+}
+);
+width = 300;
+},
+{
+associatedMasterId = m01;
+layerId = "B9D093EF-9DC1-43FE-BF90-0FA1D2E3226D";
+name = "Single Line 0";
+shapes = (
+{
+alignment = -1;
+pos = (250,0);
+ref = "kashida-ar.50";
+},
+{
+attr = {
+lineCapEnd = 0;
+lineCapStart = 0;
+lineJoin = 1;
+strokeWidth = 50;
+};
+closed = 0;
+nodes = (
+(250,-100,l),
+(281,-99,o),
+(313,-91,o),
+(338,-71,c),
+(354,-100,l),
+(30,-100,l),
+(48,-54,o),
+(81,-14,o),
+(123,12,c),
+(70,143,l),
+(151,212,l),
+(226,25,l),
+(300,25,l)
+);
+}
+);
+width = 300;
+},
+{
+associatedMasterId = m01;
+layerId = "769BD1B2-6B25-4D29-A426-4ED005ACCE93";
+name = "Single Line 200";
+shapes = (
+{
+alignment = -1;
+pos = (250,0);
+ref = "kashida-ar.50";
+},
+{
+attr = {
+lineCapEnd = 0;
+lineCapStart = 0;
+lineJoin = 1;
+strokeWidth = 50;
+};
+closed = 0;
+nodes = (
+(4500,-100,l),
+(4531,-99,o),
+(4563,-91,o),
+(4588,-71,c),
+(4604,-100,l),
+(30,-100,l),
+(48,-54,o),
+(81,-14,o),
+(123,12,c),
+(70,143,l),
+(151,212,l),
+(226,25,l),
+(300,25,l)
+);
+}
+);
+width = 300;
+},
+{
+associatedMasterId = m01;
+layerId = "D749C934-20BA-4C91-948E-38AD4DA123C5";
+name = "Single Line 400";
+shapes = (
+{
+alignment = -1;
+pos = (250,0);
+ref = "kashida-ar.50";
+},
+{
+attr = {
+lineCapEnd = 0;
+lineCapStart = 0;
+lineJoin = 1;
+strokeWidth = 50;
+};
+closed = 0;
+nodes = (
+(8800,-100,l),
+(8831,-99,o),
+(8863,-91,o),
+(8888,-71,c),
+(8904,-100,l),
+(30,-100,l),
+(48,-54,o),
+(81,-14,o),
+(123,12,c),
+(70,143,l),
+(151,212,l),
+(226,25,l),
+(300,25,l)
+);
+}
+);
+width = 300;
 }
 );
 metricRight = "=0@10";
