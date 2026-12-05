@@ -1,6 +1,7 @@
 *~
 venv
 tests/*.html
+/build
 
 # OS generated files #
 ######################
