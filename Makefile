@@ -20,10 +20,13 @@ MAKEFLAGS := -sr
 PYTHON := venv/bin/python3
 
 SOURCEDIR = sources
+SCRIPTDIR = scripts
 FONTDIR = fonts
 TESTDIR = tests
+BUILDDIR = build
 
 FONT = ${FONTDIR}/${NAME}.ttf
+SINGLELINE = ${FONTDIR}/${NAME}SingleLine.ttf
 JSON = ${TESTDIR}/shaping.json
 HTML = ${TESTDIR}/shaping.html
 SVG = FontSample.svg
@@ -47,19 +50,27 @@ DIST = ${NAME}-${VERSION}
 .PHONY: all clean dist ttf test doc ${HTML}
 
 all: ttf doc
-ttf: ${FONT}
+ttf: ${FONT} ${SINGLELINE}
 test: ${HTML}
 expectation: ${JSON}
 doc: ${SVG}
 
+${BUILDDIR}/${NAME}SingleLine.glyphs: ${GLYPHSFILE}
+	$(info   PREP   ${@F})
+	mkdir -p ${BUILDDIR}
+	${PYTHON} ${SCRIPTDIR}/single-line.py $< $@
+
 ${FONT}: ${GLYPHSFILE}
+${FONT}: SOURCEFILTERS = --filter=...
+${SINGLELINE}: ${BUILDDIR}/${NAME}SingleLine.glyphs
+${FONT} ${SINGLELINE}:
 	$(info   BUILD  ${@F})
 	${PYTHON} -m fontmake $< \
 			      --output-path=$@ \
 			      --output=variable \
 			      --verbose=WARNING \
 			      --flatten-components \
-			      --filter=... \
+			      ${SOURCEFILTERS} \
 			      --filter="alifTools.filters::ClearPlaceholdersFilter()" \
 			      --filter="alifTools.filters::FontVersionFilter(fontVersion=${VERSION})"
 
@@ -88,4 +99,4 @@ dist: ${FONT}
 	zip -rq ${DIST}.zip ${DIST}
 
 clean:
-	rm -rf ${FONT} ${SVG} ${DIST} ${DIST}.zip
+	rm -rf ${BUILDDIR} ${FONT} ${SINGLELINE} ${SVG} ${DIST} ${DIST}.zip
