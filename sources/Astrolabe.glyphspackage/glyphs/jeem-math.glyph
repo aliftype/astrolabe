@@ -1,0 +1,22 @@
+{
+category = Placeholder;
+glyphname = "jeem-math";
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = "hah-ar.alt2.isol";
+},
+{
+pos = (262,-125);
+ref = "dotbelow-ar";
+}
+);
+width = 435;
+}
+);
+script = arabic;
+subCategory = "Math, Isolated";
+unicode = 126466;
+}

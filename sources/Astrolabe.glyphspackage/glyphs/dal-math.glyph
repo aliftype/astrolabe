@@ -1,0 +1,18 @@
+{
+category = Placeholder;
+glyphname = "dal-math";
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = "dal-ar.isol";
+}
+);
+width = 600;
+}
+);
+script = arabic;
+subCategory = "Math, Isolated";
+unicode = 126467;
+}

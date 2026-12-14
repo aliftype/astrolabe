@@ -1,0 +1,18 @@
+{
+category = Placeholder;
+glyphname = "hah-math";
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = "hah-ar.isol";
+}
+);
+width = 435;
+}
+);
+script = arabic;
+subCategory = "Math, Isolated";
+unicode = 126471;
+}

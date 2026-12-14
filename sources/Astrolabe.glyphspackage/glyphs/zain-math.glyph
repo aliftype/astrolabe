@@ -1,0 +1,22 @@
+{
+category = Placeholder;
+glyphname = "zain-math";
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = "reh-ar.isol";
+},
+{
+pos = (50,276);
+ref = "dotabove-ar";
+}
+);
+width = 250;
+}
+);
+script = arabic;
+subCategory = "Math, Isolated";
+unicode = 126470;
+}

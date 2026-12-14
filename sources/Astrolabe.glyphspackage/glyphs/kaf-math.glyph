@@ -1,0 +1,18 @@
+{
+category = Placeholder;
+glyphname = "kaf-math";
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = "kaf-ar.isol";
+}
+);
+width = 650;
+}
+);
+script = arabic;
+subCategory = "Math, Isolated";
+unicode = 126474;
+}

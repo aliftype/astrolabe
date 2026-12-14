@@ -1,0 +1,22 @@
+{
+category = Placeholder;
+glyphname = "thal-math";
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = "dal-ar.isol";
+},
+{
+pos = (313,250);
+ref = "dotabove-ar";
+}
+);
+width = 600;
+}
+);
+script = arabic;
+subCategory = "Math, Isolated";
+unicode = 126488;
+}

@@ -1,0 +1,22 @@
+{
+category = Placeholder;
+glyphname = "qaf-math";
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = "qaf-ar.isol";
+},
+{
+pos = (367,300);
+ref = "twodotshorizontalabove-ar";
+}
+);
+width = 615;
+}
+);
+script = arabic;
+subCategory = "Math, Isolated";
+unicode = 126482;
+}

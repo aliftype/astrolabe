@@ -1,0 +1,22 @@
+{
+category = Placeholder;
+glyphname = "feh-math";
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = "feh-ar.isol";
+},
+{
+pos = (340,350);
+ref = "dotabove-ar";
+}
+);
+width = 550;
+}
+);
+script = arabic;
+subCategory = "Math, Isolated";
+unicode = 126480;
+}

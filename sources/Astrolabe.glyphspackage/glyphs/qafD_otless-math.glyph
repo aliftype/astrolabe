@@ -1,0 +1,18 @@
+{
+category = Placeholder;
+glyphname = "qafDotless-math";
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = "qaf-ar.isol";
+}
+);
+width = 615;
+}
+);
+script = arabic;
+subCategory = "Math, Isolated";
+unicode = 126495;
+}

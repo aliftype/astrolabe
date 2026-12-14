@@ -1,0 +1,22 @@
+{
+category = Placeholder;
+glyphname = "dad-math";
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = "sad-ar.isol";
+},
+{
+pos = (672,250);
+ref = "dotabove-ar";
+}
+);
+width = 950;
+}
+);
+script = arabic;
+subCategory = "Math, Isolated";
+unicode = 126489;
+}

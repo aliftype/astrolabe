@@ -1,0 +1,18 @@
+{
+category = Placeholder;
+glyphname = "seen-math";
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = "seen-ar.isol";
+}
+);
+width = 826;
+}
+);
+script = arabic;
+subCategory = "Math, Isolated";
+unicode = 126478;
+}

@@ -1,0 +1,18 @@
+{
+category = Placeholder;
+glyphname = "alef-math";
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = "alef-ar.isol";
+}
+);
+width = 200;
+}
+);
+script = arabic;
+subCategory = "Math, Isolated";
+unicode = 126464;
+}

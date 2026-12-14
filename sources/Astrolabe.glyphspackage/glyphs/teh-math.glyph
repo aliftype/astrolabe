@@ -1,0 +1,22 @@
+{
+category = Placeholder;
+glyphname = "teh-math";
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = "beh-ar.isol";
+},
+{
+pos = (187,280);
+ref = "twodotshorizontalabove-ar";
+}
+);
+width = 550;
+}
+);
+script = arabic;
+subCategory = "Math, Isolated";
+unicode = 126485;
+}

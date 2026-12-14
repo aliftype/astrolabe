@@ -1,0 +1,23 @@
+{
+category = Placeholder;
+glyphname = "noon-math";
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+alignment = -1;
+ref = "noon-ar.isol";
+},
+{
+pos = (372,250);
+ref = "dotabove-ar";
+}
+);
+width = 562;
+}
+);
+script = arabic;
+subCategory = "Math, Isolated";
+unicode = 126477;
+}

@@ -1,0 +1,22 @@
+{
+category = Placeholder;
+glyphname = "initialjeem-math";
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = "hah-ar.alt.isol";
+},
+{
+pos = (162,-125);
+ref = "dotbelow-ar";
+}
+);
+width = 425;
+}
+);
+script = arabic;
+subCategory = "Math, Initial";
+unicode = 126498;
+}
