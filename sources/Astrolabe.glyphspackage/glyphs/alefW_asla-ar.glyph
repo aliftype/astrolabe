@@ -17,5 +17,6 @@ ref = "wasla-ar";
 width = 200;
 }
 );
+subCategory = Letter;
 unicode = 1649;
 }

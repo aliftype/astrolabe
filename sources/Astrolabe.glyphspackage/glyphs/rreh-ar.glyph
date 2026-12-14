@@ -16,5 +16,6 @@ ref = "tahabove-ar";
 width = 250;
 }
 );
+subCategory = Letter;
 unicode = 1681;
 }

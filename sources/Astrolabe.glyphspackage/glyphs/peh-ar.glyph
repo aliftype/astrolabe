@@ -16,5 +16,6 @@ ref = "threedotsdownbelow-ar";
 width = 550;
 }
 );
+subCategory = Letter;
 unicode = 1662;
 }

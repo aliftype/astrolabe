@@ -16,5 +16,6 @@ ref = "threedotsupabove-ar";
 width = 250;
 }
 );
+subCategory = Letter;
 unicode = 1688;
 }

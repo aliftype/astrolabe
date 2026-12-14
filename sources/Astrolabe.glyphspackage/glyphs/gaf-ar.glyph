@@ -16,5 +16,6 @@ ref = "gafsarkashabove-ar";
 width = 650;
 }
 );
+subCategory = Letter;
 unicode = 1711;
 }

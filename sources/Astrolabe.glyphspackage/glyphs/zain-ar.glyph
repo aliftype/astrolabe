@@ -17,5 +17,6 @@ width = 250;
 }
 );
 metricWidth = "=1000";
+subCategory = Letter;
 unicode = 1586;
 }

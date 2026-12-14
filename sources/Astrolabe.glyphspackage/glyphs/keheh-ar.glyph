@@ -12,5 +12,6 @@ ref = "kaf-ar.isol";
 width = 650;
 }
 );
+subCategory = Letter;
 unicode = 1705;
 }
